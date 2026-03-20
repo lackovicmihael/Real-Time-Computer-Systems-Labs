@@ -1,0 +1,16 @@
+D:\visual-studio\RSSV_LV1\LV1_Zad2\bin\Debug\net8.0-windows\LV1_Zad2.exe
+D:\visual-studio\RSSV_LV1\LV1_Zad2\bin\Debug\net8.0-windows\LV1_Zad2.deps.json
+D:\visual-studio\RSSV_LV1\LV1_Zad2\bin\Debug\net8.0-windows\LV1_Zad2.runtimeconfig.json
+D:\visual-studio\RSSV_LV1\LV1_Zad2\bin\Debug\net8.0-windows\LV1_Zad2.dll
+D:\visual-studio\RSSV_LV1\LV1_Zad2\bin\Debug\net8.0-windows\LV1_Zad2.pdb
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\LV1_Zad2.Form1.resources
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\LV1_Zad2.csproj.GenerateResource.cache
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\LV1_Zad2.GeneratedMSBuildEditorConfig.editorconfig
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\LV1_Zad2.AssemblyInfoInputs.cache
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\LV1_Zad2.AssemblyInfo.cs
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\LV1_Zad2.csproj.CoreCompileInputs.cache
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\LV1_Zad2.dll
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\refint\LV1_Zad2.dll
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\LV1_Zad2.pdb
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\LV1_Zad2.genruntimeconfig.cache
+D:\visual-studio\RSSV_LV1\LV1_Zad2\obj\Debug\net8.0-windows\ref\LV1_Zad2.dll

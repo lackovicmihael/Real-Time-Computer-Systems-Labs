@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visual-studio\\RSSV_LV1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39705AB2-7E0C-4B96-0077-F20F4F7084B7}|LV1_Zad2\\LV1_Zad2.csproj|d:\\visual-studio\\rssv_lv1\\lv1_zad2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39705AB2-7E0C-4B96-0077-F20F4F7084B7}|LV1_Zad2\\LV1_Zad2.csproj|solutionrelative:lv1_zad2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39705AB2-7E0C-4B96-0077-F20F4F7084B7}|LV1_Zad2\\LV1_Zad2.csproj|d:\\visual-studio\\rssv_lv1\\lv1_zad2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39705AB2-7E0C-4B96-0077-F20F4F7084B7}|LV1_Zad2\\LV1_Zad2.csproj|solutionrelative:lv1_zad2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\visual-studio\\RSSV_LV1\\LV1_Zad2\\Form1.cs",
+              "RelativeDocumentMoniker": "LV1_Zad2\\Form1.cs",
+              "ToolTip": "D:\\visual-studio\\RSSV_LV1\\LV1_Zad2\\Form1.cs",
+              "RelativeToolTip": "LV1_Zad2\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T18:20:31.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\visual-studio\\RSSV_LV1\\LV1_Zad2\\Form1.cs",
+              "RelativeDocumentMoniker": "LV1_Zad2\\Form1.cs",
+              "ToolTip": "D:\\visual-studio\\RSSV_LV1\\LV1_Zad2\\Form1.cs [Design]",
+              "RelativeToolTip": "LV1_Zad2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T18:18:23.369Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
